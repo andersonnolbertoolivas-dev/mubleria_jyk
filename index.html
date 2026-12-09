@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mueblería J y K — Diseño &amp; Confort | Lima, Perú</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'crema': '#F8F4EC',
+        'on-crema': '#3B2418',
+        'cafe-oscuro': '#3B2418',
+        'on-cafe-oscuro': '#F8F4EC',
+        'cafe-profundo': '#2B160B',
+        'on-cafe-profundo': '#F8F4EC',
+        'dorado': '#C29A5B',
+        'on-dorado': '#3B2418',
+        'dorado-suave': '#FFEEDA',
+        'on-dorado-suave': '#3B2418',
+        'blanco': '#FFFFFF',
+        'on-blanco': '#3B2418',
+        'crema-sutil': '#F4F0E8',
+        'on-crema-sutil': '#3B2418',
+        'borde-suave': '#E6E2DA',
+        'texto-secundario': '#5C4133',
+        'texto-claro-sutil': '#E5BEAC',
+        'whatsapp': '#25D366',
+        'on-whatsapp': '#002109',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '72px',
+        'page-mobile': '20px',
+        'page-desktop': '40px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'serif'],
+        'headline': ['"Cormorant Garamond"', 'serif'],
+        'title': ['"Cormorant Garamond"', 'serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@200..600,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-crema text-on-crema font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. Encabezado fijo -->
+    <header class="sticky top-0 z-40 bg-crema border-b border-dorado">
+      <div class="max-w-6xl mx-auto px-page-mobile md:px-page-desktop py-sm md:py-md flex items-center justify-between gap-sm md:gap-lg">
+        <a href="#" class="flex items-center gap-sm md:gap-md shrink-0">
+          <img src="assets/logo.png" alt="Logo Mueblería J y K" class="w-10 h-10 md:w-12 md:h-12 rounded-sm object-contain bg-crema border border-borde-suave">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-on-crema leading-none" data-design-text-token="title-md">Mueblería J y K</span>
+            <span class="font-label text-label-sm uppercase text-texto-secundario md:mt-xs" data-design-text-token="label-sm">DISEÑO &amp; CONFORT</span>
+          </div>
+        </a>
+
+        <!-- Navegación escritorio -->
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-xl">
+          <a href="#productos" class="font-label text-label-lg text-on-crema hover:text-texto-secundario transition-colors duration-state-change" data-design-text-token="label-lg">Productos</a>
+          <a href="#contacto" class="font-label text-label-lg text-on-crema hover:text-texto-secundario transition-colors duration-state-change" data-design-text-token="label-lg">Contacto</a>
+          <a href="https://wa.me/51981004716?text=Hola%20Muebler%C3%ADa%20J%20y%20K,%20quisiera%20solicitar%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm rounded-full bg-dorado text-on-dorado px-xl py-sm font-label text-label-lg transition-colors duration-state-change hover:bg-dorado-suave focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cafe-oscuro">
+            <span data-design-text-token="label-lg">WhatsApp</span>
+          </a>
+        </nav>
+
+        <!-- Controles móvil -->
+        <div class="flex md:hidden items-center gap-sm">
+          <a href="https://wa.me/51981004716?text=Hola%20Muebler%C3%ADa%20J%20y%20K,%20quisiera%20solicitar%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-dorado text-on-dorado px-md py-sm font-label text-label-lg transition-colors duration-state-change hover:bg-dorado-suave">
+            <span data-design-text-token="label-lg">WhatsApp</span>
+          </a>
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Abrir menú" aria-expanded="false" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-borde-suave bg-blanco text-on-blanco transition-colors duration-state-change hover:border-dorado">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menú desplegable móvil -->
+      <nav id="mobile-menu" aria-label="Menú móvil" class="hidden md:hidden border-t border-borde-suave bg-crema px-page-mobile py-md flex-col gap-md">
+        <a href="#productos" class="mobile-nav-link font-label text-label-lg text-on-crema py-xs" data-design-text-token="label-lg">Productos</a>
+        <a href="#contacto" class="mobile-nav-link font-label text-label-lg text-on-crema py-xs" data-design-text-token="label-lg">Contacto</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- 2. Banner principal -->
+      <section class="max-w-6xl mx-auto px-page-mobile md:px-page-desktop py-2xl md:py-3xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 items-center gap-xl md:gap-2xl">
+          <div class="md:col-span-6 flex flex-col items-start gap-md md:gap-lg">
+            <div class="w-12 md:w-16 border-t border-dorado"></div>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-crema text-balance">Muebles que hacen tu hogar, donde estés</h1>
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-texto-secundario max-w-prose text-pretty">Sillas, mesas y comedores con diseño y confort, hechos para durar</p>
+            <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-sm sm:gap-md w-full sm:w-auto pt-xs sm:pt-sm">
+              <a href="#productos" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-sm rounded-full border border-dorado bg-blanco text-on-blanco px-xl py-md font-label text-label-lg transition-colors duration-state-change hover:bg-crema-sutil focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dorado">
+                <span data-design-text-token="label-lg">Ver productos</span>
+              </a>
+              <a href="https://wa.me/51981004716?text=Hola%20Muebler%C3%ADa%20J%20y%20K,%20deseo%20cotizar%20un%20mueble." target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm rounded-full bg-dorado text-on-dorado px-xl py-md font-label text-label-lg transition-colors duration-state-change hover:bg-dorado-suave focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cafe-oscuro">
+                <span data-design-text-token="label-lg">Cotizar ahora</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="md:col-span-6">
+            <div class="rounded-lg overflow-hidden border border-dorado bg-blanco p-xs md:p-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCjkmbuYJSj5BDIo25UjP7aY0T4T0an8Sh4vU0LKA6APdrzHfC9nblbPB0yelDtfrM3H_qAu8NDw3MXpvL0Qz2C4cU0OoB6ZuLT7BGVeMiQJ48OS4Bt77IMjWkZZfZb97bsMayWljeh5qMmQ_V13EJcCjQrBNEm_GvwZJ4eqgmkE8DAhvQdacq1yBVNkiZBrwVGfZrWn0GCJybN9e91X7RW0YsU88cLbqRnkDm4H9HsFX6moWh8" alt="Comedor de madera elegante con sillas tapizadas en ambiente luminoso" class="w-full aspect-[4/3] object-cover rounded-md">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Nuestros productos -->
+      <section id="productos" class="max-w-6xl mx-auto px-page-mobile md:px-page-desktop py-2xl md:py-3xl border-t border-borde-suave">
+        <div class="flex flex-col items-center text-center gap-sm md:gap-md mb-xl md:mb-2xl">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-crema" data-design-text-token="headline-lg">Nuestros productos</h2>
+          <div class="w-12 md:w-16 border-t border-dorado"></div>
+
+          <div class="flex flex-wrap items-center justify-center gap-sm pt-sm" role="group" aria-label="Filtrar productos por categoría">
+            <button type="button" data-filter="Todos" class="filter-btn rounded-full bg-dorado text-on-dorado px-lg py-sm font-label text-label-lg transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Todos</span>
+            </button>
+            <button type="button" data-filter="Sillas" class="filter-btn rounded-full border border-borde-suave bg-blanco text-on-blanco px-lg py-sm font-label text-label-lg transition-colors duration-state-change hover:border-dorado">
+              <span data-design-text-token="label-lg">Sillas</span>
+            </button>
+            <button type="button" data-filter="Mesas" class="filter-btn rounded-full border border-borde-suave bg-blanco text-on-blanco px-lg py-sm font-label text-label-lg transition-colors duration-state-change hover:border-dorado">
+              <span data-design-text-token="label-lg">Mesas</span>
+            </button>
+            <button type="button" data-filter="Comedores" class="filter-btn rounded-full border border-borde-suave bg-blanco text-on-blanco px-lg py-sm font-label text-label-lg transition-colors duration-state-change hover:border-dorado">
+              <span data-design-text-token="label-lg">Comedores</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 items-stretch gap-lg md:gap-xl">
+          <!-- Producto 1 -->
+          <article data-category="Sillas" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-blanco text-on-blanco border border-borde-suave rounded-md overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-dorado">
+            <div class="aspect-[4/3] w-full bg-crema-sutil overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD0AN2QtoMtq-ZsD0xJ6w3JBiw9KfxlWf1AI54e6bs5Z-hvz0H32nKiWkehcQOnytTswPsY1mRLgYG8oO5ipbbX8-4qptgh9uuynZTt5-oHEwhmkboBZkSl8Sepzr09Cqfz1gHT4QA8A5KlP8b_EYFrE_uYk4xwFHLzPXdPAQq7eksJXY0WzXEdvArIHUCdOH9BafDTpy5Fp1npUyi3jV_K1ADjjhMK0hv0xiwe2Zc2DbbmfmhCtnDH" alt="Silla tapizada en tela beige con estructura de madera" class="w-full h-full object-cover">
+            </div>
+            <div class="p-lg flex flex-col gap-md flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <span class="font-label text-label-sm uppercase text-texto-secundario" data-design-text-token="label-sm">Sillas</span>
+                <h3 class="font-title text-title-md text-on-blanco" data-design-text-token="title-md">Silla tapizada</h3>
+                <p class="font-body text-body-md text-texto-secundario text-pretty" data-design-text-token="body-md">Respaldo curvo en madera sólida y tapiz suave para el comedor.</p>
+              </div>
+              <footer class="pt-md border-t border-borde-suave">
+                <a href="https://wa.me/51981004716?text=Hola,%20quisiera%20consultar%20el%20precio%20de%20la%20Silla%20tapizada." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-sm rounded-full bg-dorado text-on-dorado px-lg py-md md:py-sm font-label text-label-lg transition-colors duration-state-change hover:bg-dorado-suave">
+                  <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg">Consultar precio</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Producto 2 -->
+          <article data-category="Sillas" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-blanco text-on-blanco border border-borde-suave rounded-md overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-dorado">
+            <div class="aspect-[4/3] w-full bg-crema-sutil overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVJWv9nsJDKy-CF8bNNhfopHnKy7kAjKhs2rnYbN0lg9VRc9kFHRuA43ayHpAC4ZIUmgmV1mouqF2hvyVYFYqfHX47Z-fy6l8LMdTMc6d-2nv9M-3XNN7lSImKu4O4-sdjHyeLBoXuaoH8Q5k5huxUux6JE-fUcoWpDPm-hxPbtuHH1cvR8yXXcIZrCZuZhI5eOB6-VUL9S3F82pD6gxoZBaEz_LSCI5g0hM8DZ-0uvusASlVM" alt="Taburete alto de madera con apoya pies dorado" class="w-full h-full object-cover">
+            </div>
+            <div class="p-lg flex flex-col gap-md flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <span class="font-label text-label-sm uppercase text-texto-secundario" data-design-text-token="label-sm">Sillas</span>
+                <h3 class="font-title text-title-md text-on-blanco" data-design-text-token="title-md">Taburete alto</h3>
+                <p class="font-body text-body-md text-texto-secundario text-pretty" data-design-text-token="body-md">Ideal para barra o isla de cocina, con asiento acolchado y reposapiés.</p>
+              </div>
+              <footer class="pt-md border-t border-borde-suave">
+                <a href="https://wa.me/51981004716?text=Hola,%20quisiera%20consultar%20el%20precio%20del%20Taburete%20alto." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-sm rounded-full bg-dorado text-on-dorado px-lg py-md md:py-sm font-label text-label-lg transition-colors duration-state-change hover:bg-dorado-suave">
+                  <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg">Consultar precio</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Producto 3 -->
+          <article data-category="Mesas" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-blanco text-on-blanco border border-borde-suave rounded-md overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-dorado">
+            <div class="aspect-[4/3] w-full bg-crema-sutil overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCwTLQUpXD9lFH6ejz6sKCgmG2P2zeArxMsbVqe6IZE4oeYv2IcfimkwxwlyB5IJRyRMzCgn1uq1FgnRccwTlwpbhKSoDmYnA0EXi9wWz-fC1HN08_kZLBEExtWeUipnNvulleryUMhV4vETlG5tsNb4GePLWDtYCYTazTl3fMNtj_OrXLuN_ugjxmql6c_BuYZttoyjKCuXOuJhYlHuZBWGzJEuG4QbQMc8M0-MbJsF6FeZ-q_" alt="Mesa de comedor rectangular de madera natural" class="w-full h-full object-cover">
+            </div>
+            <div class="p-lg flex flex-col gap-md flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <span class="font-label text-label-sm uppercase text-texto-secundario" data-design-text-token="label-sm">Mesas</span>
+                <h3 class="font-title text-title-md text-on-blanco" data-design-text-token="title-md">Mesa de comedor</h3>
+                <p class="font-body text-body-md text-texto-secundario text-pretty" data-design-text-token="body-md">Tablero amplio de líneas limpias y acabado protector contra manchas.</p>
+              </div>
+              <footer class="pt-md border-t border-borde-suave">
+                <a href="https://wa.me/51981004716?text=Hola,%20quisiera%20consultar%20el%20precio%20de%20la%20Mesa%20de%20comedor." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-sm rounded-full bg-dorado text-on-dorado px-lg py-md md:py-sm font-label text-label-lg transition-colors duration-state-change hover:bg-dorado-suave">
+                  <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg">Consultar precio</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Producto 4 -->
+          <article data-category="Mesas" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-blanco text-on-blanco border border-borde-suave rounded-md overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-dorado">
+            <div class="aspect-[4/3] w-full bg-crema-sutil overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDnx3p3WIp38cM7hchoK62cxN6GJTRWt6UP4CxL3cdmJMNvm3SxykmeolhE8r0DcbsyccE9aKjcSolQWi5MtunqP9BgC1hKxppS6aLDkubDpAH0DUIPACGTLityuNyt2nP_N-nvSE2qJSVOsVGhmjhCTGbmflo3wbsOSHFBeRPI6cV7oGpFiKOh0AYFz77SzeKvV7A_4NjEap8rq74kGTlCryfTFyEakpRkm2659R3X5o1XNKzL" alt="Mesa redonda de madera con base central" class="w-full h-full object-cover">
+            </div>
+            <div class="p-lg flex flex-col gap-md flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <span class="font-label text-label-sm uppercase text-texto-secundario" data-design-text-token="label-sm">Mesas</span>
+                <h3 class="font-title text-title-md text-on-blanco" data-design-text-token="title-md">Mesa redonda</h3>
+                <p class="font-body text-body-md text-texto-secundario text-pretty" data-design-text-token="body-md">Base central estable que optimiza el espacio en comedores acogedores.</p>
+              </div>
+              <footer class="pt-md border-t border-borde-suave">
+                <a href="https://wa.me/51981004716?text=Hola,%20quisiera%20consultar%20el%20precio%20de%20la%20Mesa%20redonda." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-sm rounded-full bg-dorado text-on-dorado px-lg py-md md:py-sm font-label text-label-lg transition-colors duration-state-change hover:bg-dorado-suave">
+                  <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg">Consultar precio</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Producto 5 -->
+          <article data-category="Comedores" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-blanco text-on-blanco border border-borde-suave rounded-md overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-dorado">
+            <div class="aspect-[4/3] w-full bg-crema-sutil overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNmUCwO9DtZ5d5tzxA4_dHV4khzVMsk_8hdVoLArqeW6nzaPo6_FFDFR3p_Z18joFcidDvvFCKQkzmJS6tdeb1sbiZMFQWOLdn4ijoX3HaWBsTxoY9ZGk1ah-s62FAN_zhd4d3FfmVLJWQ3XWxeggMRNNz4BWWrXCUFP7rVupLAZdiT6BrPYZ18SiQ_58WVL_8hwSa27cMygRvziXwtmg_AKYGvd9BK0co9qASFrSNh5MFJXOpPA" alt="Juego de comedor de madera con sillas a juego" class="w-full h-full object-cover">
+            </div>
+            <div class="p-lg flex flex-col gap-md flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <span class="font-label text-label-sm uppercase text-texto-secundario" data-design-text-token="label-sm">Comedores</span>
+                <h3 class="font-title text-title-md text-on-blanco" data-design-text-token="title-md">Juego de comedor</h3>
+                <p class="font-body text-body-md text-texto-secundario text-pretty" data-design-text-token="body-md">Conjunto completo de mesa y sillas en armonía para reuniones diarias.</p>
+              </div>
+              <footer class="pt-md border-t border-borde-suave">
+                <a href="https://wa.me/51981004716?text=Hola,%20quisiera%20consultar%20el%20precio%20del%20Juego%20de%20comedor." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-sm rounded-full bg-dorado text-on-dorado px-lg py-md md:py-sm font-label text-label-lg transition-colors duration-state-change hover:bg-dorado-suave">
+                  <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg">Consultar precio</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Producto 6 -->
+          <article data-category="Comedores" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-blanco text-on-blanco border border-borde-suave rounded-md overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-dorado">
+            <div class="aspect-[4/3] w-full bg-crema-sutil overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD0039Ytr4hDTukHSK62QKWldlkdMS4729Rih9q3IRhaXPC_tFFz-68pElRKtpWgKIlSVeYrmNxAEF5S51BMormnkeUa26io0wFw9Yc7neR61E6Ou9ZXChFkFCAKEVUOlmWjZ0fIkseswfGpKEeZep7Z2FSiRHgaa3xyuaWNyUumvqXMH39CfUPOj9hoYlSzBUlAtzxWTVpxUwZlhT5BAXMSOUlLqoonsgRxqZVKFsfKl4UEO4" alt="Banca de madera natural con bordes suavizados" class="w-full h-full object-cover">
+            </div>
+            <div class="p-lg flex flex-col gap-md flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <span class="font-label text-label-sm uppercase text-texto-secundario" data-design-text-token="label-sm">Comedores</span>
+                <h3 class="font-title text-title-md text-on-blanco" data-design-text-token="title-md">Banca de madera</h3>
+                <p class="font-body text-body-md text-texto-secundario text-pretty" data-design-text-token="body-md">Asiento versátil de veta natural para complementar tu mesa o recibidor.</p>
+              </div>
+              <footer class="pt-md border-t border-borde-suave">
+                <a href="https://wa.me/51981004716?text=Hola,%20quisiera%20consultar%20el%20precio%20de%20la%20Banca%20de%20madera." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-sm rounded-full bg-dorado text-on-dorado px-lg py-md md:py-sm font-label text-label-lg transition-colors duration-state-change hover:bg-dorado-suave">
+                  <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg">Consultar precio</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. ¿Por qué elegirnos? -->
+      <section class="max-w-6xl mx-auto px-page-mobile md:px-page-desktop py-2xl md:py-3xl border-t border-borde-suave">
+        <div class="flex flex-col items-center text-center gap-sm md:gap-md mb-xl md:mb-2xl">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-crema" data-design-text-token="headline-lg">¿Por qué elegirnos?</h2>
+          <div class="w-12 md:w-16 border-t border-dorado"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 items-stretch gap-md md:gap-xl">
+          <!-- Beneficio 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-blanco text-on-blanco border border-borde-suave rounded-md p-lg md:p-xl flex flex-col gap-sm md:gap-md">
+            <header class="flex flex-row md:flex-col items-center md:items-start gap-md">
+              <div class="w-11 h-11 md:w-12 md:h-12 rounded-full border border-dorado flex items-center justify-center text-dorado shrink-0">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0, 'wght' 200;" aria-hidden="true">carpenter</span>
+              </div>
+              <h3 class="font-title text-title-md text-on-blanco" data-design-text-token="title-md">Fabricación propia</h3>
+            </header>
+            <p class="font-body text-body-md text-texto-secundario text-pretty" data-design-text-token="body-md">
+              Elaborados en nuestro taller con madera seleccionada y acabados duraderos.
+            </p>
+          </article>
+
+          <!-- Beneficio 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-blanco text-on-blanco border border-borde-suave rounded-md p-lg md:p-xl flex flex-col gap-sm md:gap-md">
+            <header class="flex flex-row md:flex-col items-center md:items-start gap-md">
+              <div class="w-11 h-11 md:w-12 md:h-12 rounded-full border border-dorado flex items-center justify-center text-dorado shrink-0">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0, 'wght' 200;" aria-hidden="true">local_shipping</span>
+              </div>
+              <h3 class="font-title text-title-md text-on-blanco" data-design-text-token="title-md">Envíos en Lima</h3>
+            </header>
+            <p class="font-body text-body-md text-texto-secundario text-pretty" data-design-text-token="body-md">
+              Entregas puntuales y cuidadosas a domicilio en todos los distritos de Lima.
+            </p>
+          </article>
+
+          <!-- Beneficio 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-blanco text-on-blanco border border-borde-suave rounded-md p-lg md:p-xl flex flex-col gap-sm md:gap-md">
+            <header class="flex flex-row md:flex-col items-center md:items-start gap-md">
+              <div class="w-11 h-11 md:w-12 md:h-12 rounded-full border border-dorado flex items-center justify-center text-dorado shrink-0">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0, 'wght' 200;" aria-hidden="true">payments</span>
+              </div>
+              <h3 class="font-title text-title-md text-on-blanco" data-design-text-token="title-md">Pagos fáciles</h3>
+            </header>
+            <p class="font-body text-body-md text-texto-secundario text-pretty" data-design-text-token="body-md">
+              Aceptamos Yape, Plin, transferencia bancaria o efectivo contra entrega.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. Contacto -->
+      <section id="contacto" class="bg-cafe-oscuro text-on-cafe-oscuro py-2xl md:py-3xl">
+        <div class="max-w-6xl mx-auto px-page-mobile md:px-page-desktop flex flex-col items-center text-center gap-lg md:gap-xl">
+          <div class="flex flex-col items-center gap-sm md:gap-md">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-cafe-oscuro text-balance" data-design-text-token="headline-lg">Escríbenos y cotiza tu mueble</h2>
+            <div class="w-12 md:w-16 border-t border-dorado"></div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 items-stretch gap-md md:gap-xl w-full">
+            <a href="https://wa.me/51981004716" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-cafe-profundo text-on-cafe-profundo border border-dorado rounded-md p-lg md:p-xl flex flex-col items-center justify-center gap-xs md:gap-sm transition-colors duration-state-change hover:bg-cafe-oscuro">
+              <span class="material-symbols-outlined text-dorado" style="font-variation-settings: 'FILL' 0, 'wght' 200;" aria-hidden="true">call</span>
+              <span class="font-label text-label-sm uppercase text-dorado" data-design-text-token="label-sm">WhatsApp / Teléfono</span>
+              <span class="font-title text-title-md text-on-cafe-profundo tabular-nums" data-design-text-token="title-md">+51 981 004 716</span>
+            </a>
+
+            <a href="https://wa.me/51967921960" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-cafe-profundo text-on-cafe-profundo border border-dorado rounded-md p-lg md:p-xl flex flex-col items-center justify-center gap-xs md:gap-sm transition-colors duration-state-change hover:bg-cafe-oscuro">
+              <span class="material-symbols-outlined text-dorado" style="font-variation-settings: 'FILL' 0, 'wght' 200;" aria-hidden="true">call</span>
+              <span class="font-label text-label-sm uppercase text-dorado" data-design-text-token="label-sm">WhatsApp / Teléfono</span>
+              <span class="font-title text-title-md text-on-cafe-profundo tabular-nums" data-design-text-token="title-md">+51 967 921 960</span>
+            </a>
+
+            <a href="mailto:mubleriajykdm@gmail.com" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-cafe-profundo text-on-cafe-profundo border border-dorado rounded-md p-lg md:p-xl flex flex-col items-center justify-center gap-xs md:gap-sm transition-colors duration-state-change hover:bg-cafe-oscuro">
+              <span class="material-symbols-outlined text-dorado" style="font-variation-settings: 'FILL' 0, 'wght' 200;" aria-hidden="true">mail</span>
+              <span class="font-label text-label-sm uppercase text-dorado" data-design-text-token="label-sm">Correo</span>
+              <span class="font-title text-title-md text-on-cafe-profundo break-all" data-design-text-token="title-md">mubleriajykdm@gmail.com</span>
+            </a>
+          </div>
+
+          <p class="font-body text-body-md text-texto-claro-sutil" data-design-text-token="body-md">Atendemos en Lima, Perú</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- 6. Pie de página café muy oscuro -->
+    <footer class="bg-cafe-profundo text-on-cafe-profundo border-t border-dorado py-2xl">
+      <div class="max-w-6xl mx-auto px-page-mobile md:px-page-desktop flex flex-col items-center gap-lg text-center">
+        <div class="bg-crema rounded-md p-sm border border-dorado">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBqUQnq5mkNFLQ7l4y6TioOikNJpx2_U6jn5z53wniWZDyd14hOtUKhjHXuryG4l9DRoFjfDS2Yzrp-tW-nE_IDyHfvY80Bv69gkoIOV9boWavDwPhCXtWuxm14__eQlzd5Gz3qYxH_KUM-9-4JwiEYOzyaTheBlP_2jRJpXyifGvUIfsNBQSqmo6y9jZgv_lrcv58W0K-0zvyx5DyWjQ-HhFw6qoVXIZIhr_RkVGHlzfal-8nqRUf4Pw" alt="Logo Mueblería J y K" class="w-20 h-20 md:w-24 md:h-24 object-contain">
+        </div>
+
+        <nav aria-label="Enlaces del pie de página" class="flex flex-wrap items-center justify-center gap-lg md:gap-xl">
+          <a href="#productos" class="font-label text-label-lg text-on-cafe-profundo hover:text-dorado transition-colors duration-state-change" data-design-text-token="label-lg">Productos</a>
+          <a href="#contacto" class="font-label text-label-lg text-on-cafe-profundo hover:text-dorado transition-colors duration-state-change" data-design-text-token="label-lg">Contacto</a>
+          <a href="#" class="font-label text-label-lg text-on-cafe-profundo hover:text-dorado transition-colors duration-state-change" data-design-text-token="label-lg">Facebook</a>
+          <a href="#" class="font-label text-label-lg text-on-cafe-profundo hover:text-dorado transition-colors duration-state-change" data-design-text-token="label-lg">Instagram</a>
+          <a href="#" class="font-label text-label-lg text-on-cafe-profundo hover:text-dorado transition-colors duration-state-change" data-design-text-token="label-lg">TikTok</a>
+          <a href="#" class="font-label text-label-lg text-on-cafe-profundo hover:text-dorado transition-colors duration-state-change" data-design-text-token="label-lg">Libro de Reclamaciones</a>
+        </nav>
+
+        <div class="w-full border-t border-cafe-oscuro pt-lg">
+          <p class="font-body text-body-md text-texto-claro-sutil text-balance" data-design-text-token="body-md">© 2026 Mueblería J y K · Diseño &amp; Confort · Lima, Perú</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- EXTRA: Botón flotante verde de WhatsApp -->
+  <a href="https://wa.me/51981004716?text=Hola%20Muebler%C3%ADa%20J%20y%20K,%20quisiera%20cotizar%20un%20mueble." target="_blank" rel="noopener noreferrer" aria-label="Cotizar por WhatsApp" class="fixed bottom-md right-md md:bottom-lg md:right-lg z-50 inline-flex items-center justify-center w-14 h-14 rounded-full bg-whatsapp text-on-whatsapp border border-on-whatsapp transition-transform duration-state-change hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cafe-oscuro">
+    <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+  </a>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById('mobile-menu-toggle');
+      const menu = document.getElementById('mobile-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          const isHidden = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden');
+          menu.classList.toggle('flex');
+          toggle.setAttribute('aria-expanded', String(isHidden));
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            menu.classList.add('hidden');
+            menu.classList.remove('flex');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      const buttons = document.querySelectorAll('.filter-btn');
+      const cards = document.querySelectorAll('.product-card');
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const category = btn.getAttribute('data-filter');
+          buttons.forEach(function (b) {
+            b.classList.remove('bg-dorado', 'text-on-dorado');
+            b.classList.add('border', 'border-borde-suave', 'bg-blanco', 'text-on-blanco');
+          });
+          btn.classList.remove('border', 'border-borde-suave', 'bg-blanco', 'text-on-blanco');
+          btn.classList.add('bg-dorado', 'text-on-dorado');
+          cards.forEach(function (card) {
+            const cardCat = card.getAttribute('data-category');
+            if (category === 'Todos' || cardCat === category) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
